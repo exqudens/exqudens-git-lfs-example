@@ -72,10 +72,5 @@ git config --global lfs.locksverify false
 
 01. `git lfs track "*.png"`
 01. `git add .gitattributes src/test/resources/png/1.png`
-01. `echo`
-01. `echo`
-01. `echo`
-01. `echo`
-01. `echo`
-01. `echo`
-01. `echo`
+01. `git commit -m "Test separate LFS folder"`
+01. `git push`
