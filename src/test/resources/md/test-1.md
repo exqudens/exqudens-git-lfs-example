@@ -74,3 +74,9 @@ git config --global lfs.locksverify false
 01. `git add .gitattributes src/test/resources/png/1.png`
 01. `git commit -m "Test separate LFS folder"`
 01. `git push`
+01. `cd ..`
+01. `rm -rf exqudens-git-lfs-example`
+01. `git clone https://github.com/exqudens/exqudens-git-lfs-example.git`
+01. `cd exqudens-git-lfs-example`
+01. `git show HEAD:src/test/resources/png/1.png`
+01. check `github` -> `Account Settings` -> `Repositories` -> `exqudens-git-lfs-example`
